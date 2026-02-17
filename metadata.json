@@ -1,0 +1,6 @@
+
+{
+  "name": "Conversor para PDF",
+  "description": "Uma utilidade elegante e de alta performance para converter múltiplas imagens em um único PDF com reordenação personalizada e interface arrasta-e-solta.",
+  "requestFramePermissions": []
+}
